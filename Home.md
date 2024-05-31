@@ -14,9 +14,8 @@ Python 3
 TkInter for the GUI
 
 To download the Sugarscape software, clone the repository from GitHub:
-```git clone``` 
-https://github.com/nkremerh/sugarscape.git
-```cd sugarscape```
+```git clone https://github.com/nkremerh/sugarscape.git
+cd sugarscape```
 
 ### Setup Environment:
 Run the setup command to check for local installations of Bash and Python and configure the necessary aliases.
