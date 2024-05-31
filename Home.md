@@ -25,6 +25,7 @@ Run Simulation: To run the Sugarscape simulation with the default settings and s
 make test
 
 Edit Configuration: Open the config.json file and modify the agentDecisionModels to use the "rawSugarscape" decision model. The configuration should look like this:
+```
 {
     "dataCollectionOptions": {
         ...
@@ -37,6 +38,7 @@ Edit Configuration: Open the config.json file and modify the agentDecisionModels
         ...
     }
 }
+```
 Run the simulation with the updated configuration using: make test
 
 
@@ -44,6 +46,7 @@ Changing Seed Configuration
 To change the seed configuration and run the simulation with a different set of seeds, follow these steps:
 
 Edit Configuration: Open the config.json file and modify the numSeeds and any other relevant options under the dataCollectionOptions section. For example:
+```
 {
     "dataCollectionOptions": {
         ...
@@ -51,7 +54,7 @@ Edit Configuration: Open the config.json file and modify the numSeeds and any ot
         ...
     }
 }
-
+```
 Generate the new set of random seeds by running the following command:
 make seeds
 This will generate a set of 200 random seeds for the simulation and store the results in the data directory. Run the simulation with the new seeds.
