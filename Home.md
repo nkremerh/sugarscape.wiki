@@ -17,13 +17,16 @@ To download the Sugarscape software, clone the repository from GitHub:
 git clone https://github.com/yourusername/sugarscape.git
 cd sugarscape
 
-### Setup Environment: Run the setup command to check for local installations of Bash and Python and configure the necessary aliases.
+### Setup Environment:
+Run the setup command to check for local installations of Bash and Python and configure the necessary aliases.
 make setup
 
-### Run Simulation: To run the Sugarscape simulation with the default settings and store the log results in log.json, use:
+### Run Simulation: 
+To run the Sugarscape simulation with the default settings and store the log results in log.json, use:
 make test
 
-### Edit Configuration: Open the config.json file and modify the agentDecisionModels to use the "rawSugarscape" decision model. The configuration should look like this:
+### Edit Configuration: 
+Open the config.json file and modify the agentDecisionModels to use the "rawSugarscape" decision model. The configuration should look like this:
 ```
 {
     "dataCollectionOptions": {
