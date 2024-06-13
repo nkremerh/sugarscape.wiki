@@ -270,7 +270,7 @@ Importance: Determines the horizontal size of the simulation space.
 Effect: Influences spatial dynamics.
 
 
-### Simulation Properties
+## Simulation Properties
 
 Headless Mode: false  
 Description: Enables the user to run the simulation without a graphical interface.  
@@ -327,7 +327,7 @@ Description: Sets the number of simulation timesteps.
 Importance: Determines the duration of the simulation.  
 Effect: Influences the time frame of observed dynamics.
 
-### Additional Configuration Options
+## Additional Configuration Options
 
 Bash Alias: "bash"  
 Description: Sets the alias for Bash commands.  
