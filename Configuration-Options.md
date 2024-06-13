@@ -4,7 +4,7 @@ The Sugarscape simulation allows for customization through a JSON configuration 
 
 Below are descriptions of some key configuration options and their importance:
 
-### Agent Properties
+## Agent Properties
 
 Aggression Factor: [0, 0]
 Description: Sets the aggressiveness of agents.
@@ -167,7 +167,7 @@ Importance: Affects how agents perceive the environment.
 Effect: Influences navigation and resource location.
 
 
-### Environment Properties
+## Environment Properties
 
 Equator: -1
 Description: Sets the equator for seasonal changes.
@@ -219,7 +219,7 @@ Description: Sets the pollution factor for spice consumption.
 Importance: Determines environmental impact of consumption.
 Effect: Influences pollution levels and resource use.
 
-Spice Peaks: [[15, 15], [35, 35]]
+Spice Peaks: [ [15, 15], [35, 35] ]
 Description: Sets the locations of spice peaks.
 Importance: Determines high resource areas.
 Effect: Influences agent migration and resource competition.
@@ -239,7 +239,7 @@ Description: Sets the pollution factor for sugar consumption.
 Importance: Determines environmental impact of consumption.
 Effect: Influences pollution levels and resource use.
 
-Sugar Peaks: [[15, 35], [35, 15]]
+Sugar Peaks: [ [15, 35], [35, 15] ]
 Description: Sets the locations of sugar peaks.
 Importance: Determines high resource areas.
 Effect: Influences agent migration and resource competition.
