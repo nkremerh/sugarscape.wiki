@@ -1,3 +1,5 @@
+
+***
 The Sugarscape simulation allows for customization through a JSON configuration file, enabling users to override default settings and explore different scenarios to understand how various factors influence the simulation outcomes.
 
 Below are descriptions of some key configuration options and their importance:
@@ -332,7 +334,7 @@ Description: Sets the alias for Bash commands.
 Importance: Ensures correct command execution.
 Effect: Influences shell script execution.
 
-Decision Models: [["none"]]
+Decision Models: [ [ "none" ] ]
 Description: Defines the decision-making models for agents.
 Importance: Determines agent behavior strategies.
 Effect: Influences simulation outcomes.
@@ -352,7 +354,7 @@ Description: Sets the number of random seeds.
 Importance: Provides diversity in simulation runs.
 Effect: Allows for varied experiments.
 
-Plots: ["population", "meanttl", "starvationCombat", "wealth", "wealthNormalized"]
+Plots: [ "population", "meanttl", "starvationCombat", "wealth", "wealthNormalized" ]
 Description: Defines the plots to generate.
 Importance: Determines the data visualization.
 Effect: Provides insights into simulation results.
@@ -365,4 +367,4 @@ Effect: Influences the granularity of visual data.
 Python Alias: "python"
 Description: Sets the alias for Python commands.
 Importance: Ensures correct command execution.
-Effect: Influences script execution.
+Effect: Influences script execution.__
