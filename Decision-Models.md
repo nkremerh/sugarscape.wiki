@@ -15,6 +15,8 @@ The Egoist decision model characterizes agents that focus solely on their own be
 # Plots
 
 ### Population Plot:
+![Population](https://github.com/hadiyachishti/sugarscape/blob/ff95f0b8dc03f48ee7c7b0731203b5db6bb41770/meanttl.jpg)
+
 This plot shows the population of agents over time for different decision models. It tracks how the population of agents changes at each timestep.
 Purpose: To visualize how different decision models affect the survival and reproduction of agents over time.
 
