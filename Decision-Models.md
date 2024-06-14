@@ -15,7 +15,7 @@ The Egoist decision model characterizes agents that focus solely on their own be
 # Plots
 
 ### Population Plot:
-![Population](https://github.com/hadiyachishti/sugarscape/blob/ff95f0b8dc03f48ee7c7b0731203b5db6bb41770/meanttl.jpg)
+
 
 This plot shows the population of agents over time for different decision models. It tracks how the population of agents changes at each timestep.
 Purpose: To visualize how different decision models affect the survival and reproduction of agents over time.
@@ -24,7 +24,7 @@ Purpose: To visualize how different decision models affect the survival and repr
 This plot displays the mean age at which agents die, tracked over time.
 Purpose: To compare the life expectancy of agents across various decision models and to observe trends in agent mortality over time.
 
-### Mean Time to Live Plot: 
+### Mean Time to Live Plot:       
 This plot illustrates the mean time to live for agents, showing how long agents are expected to live from birth to death across different timesteps.
 Purpose: To assess the impact of different decision models on the lifespan of agents, giving insights into how quickly agents reach the end of their life cycle.
 
@@ -33,6 +33,7 @@ This plot shows the total wealth accumulated by agents over time for each decisi
 Purpose: To analyze the economic success and resource accumulation of agents under different decision models.
 
 ### Total Wealth Normalized Plot:
+![Wealth Normalized](https://github.com/hadiyachishti/sugarscape/blob/50b5426bdb5afbfa584b624a777f5e1bc7c18391/wealth-normalized.pdf)
 This plot normalizes the total wealth by dividing it by the population at each timestep, showing the average wealth per agent.
 Purpose: To provide a more nuanced view of wealth distribution by accounting for population changes, allowing for comparison of wealth per agent across decision models.
 
