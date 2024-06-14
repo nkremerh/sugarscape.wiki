@@ -29,6 +29,8 @@ This plot illustrates the mean time to live for agents, showing how long agents 
 Purpose: To assess the impact of different decision models on the lifespan of agents, giving insights into how quickly agents reach the end of their life cycle.
 
 ### Total Wealth Plot:
+![Total Wealth](https://github.com/hadiyachishti/sugarscape/blob/617624addd93df85ff46a20c9c50797ed6ed8f2a/Screenshot%202024-06-13%20165508.png)
+
 This plot shows the total wealth accumulated by agents over time for each decision model. It tracks the economic performance of agents.
 Purpose: To analyze the economic success and resource accumulation of agents under different decision models.
 
