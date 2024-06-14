@@ -9,7 +9,7 @@ This reimplementation of Sugarscape is an agent-based simulation platform explor
 ## Tutorial
 
 ### Required Installations:
-Bash
+Bash 4.3 (or greater)
 Python 3
 TkInter for the GUI
 
