@@ -16,29 +16,42 @@ The Egoist decision model characterizes agents that focus solely on their own be
 
 ### Population Plot:
 
+![Population](https://github.com/hadiyachishti/sugarscape/blob/f77ff58f47cbc36e6c404ca7005a927954c2ef35/population.png)
 
 This plot shows the population of agents over time for different decision models. It tracks how the population of agents changes at each timestep.
 Purpose: To visualize how different decision models affect the survival and reproduction of agents over time.
 
 ### Mean Age at Death Plot:
+
+![Mean Age at Death](https://github.com/hadiyachishti/sugarscape/blob/f77ff58f47cbc36e6c404ca7005a927954c2ef35/mean-age-at-death.png)
+
 This plot displays the mean age at which agents die, tracked over time.
 Purpose: To compare the life expectancy of agents across various decision models and to observe trends in agent mortality over time.
 
-### Mean Time to Live Plot:       
+### Mean Time to Live Plot:
+
+![Mean TTL](https://github.com/hadiyachishti/sugarscape/blob/f77ff58f47cbc36e6c404ca7005a927954c2ef35/meanttl.png) 
+
 This plot illustrates the mean time to live for agents, showing how long agents are expected to live from birth to death across different timesteps.
 Purpose: To assess the impact of different decision models on the lifespan of agents, giving insights into how quickly agents reach the end of their life cycle.
 
 ### Total Wealth Plot:
-![Total Wealth](https://github.com/hadiyachishti/sugarscape/blob/617624addd93df85ff46a20c9c50797ed6ed8f2a/Screenshot%202024-06-13%20165508.png)
+
+![Total Wealth](https://github.com/hadiyachishti/sugarscape/blob/f77ff58f47cbc36e6c404ca7005a927954c2ef35/wealth.png)
 
 This plot shows the total wealth accumulated by agents over time for each decision model. It tracks the economic performance of agents.
 Purpose: To analyze the economic success and resource accumulation of agents under different decision models.
 
 ### Total Wealth Normalized Plot:
-![Wealth Normalized](https://github.com/hadiyachishti/sugarscape/blob/50b5426bdb5afbfa584b624a777f5e1bc7c18391/wealth-normalized.pdf)
+
+![Wealth Normalized](https://github.com/hadiyachishti/sugarscape/blob/f77ff58f47cbc36e6c404ca7005a927954c2ef35/wealth-normalized.png)
+
 This plot normalizes the total wealth by dividing it by the population at each timestep, showing the average wealth per agent.
 Purpose: To provide a more nuanced view of wealth distribution by accounting for population changes, allowing for comparison of wealth per agent across decision models.
 
 ### Starvation and Combat Deaths Plot: 
+
+![Deaths](https://github.com/hadiyachishti/sugarscape/blob/f77ff58f47cbc36e6c404ca7005a927954c2ef35/deaths.png)
+
 This plot shows the combined deaths due to starvation and combat as a fraction of the population over time. It tracks how many agents die from these specific causes.
 Purpose: To understand the mortality rate due to starvation and combat, providing insights into the dangers and challenges faced by agents under different decision models.
