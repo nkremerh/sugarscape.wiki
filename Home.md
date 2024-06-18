@@ -64,5 +64,31 @@ Generate the new set of random seeds by running the following command:
 `make seeds`
 This will generate a set of 200 random seeds for the simulation and store the results in the data directory. Run the simulation with the new seeds.
 
+To set a fixed seed to ensure reproducibility, follow these steps:
 
+Edit Configuration: Open the config.json file and modify seed and any other relevant options under the sugarscapeOptions section.
+For example:
+```
+{
+    "sugarscapeOptions": {
+        ...
+        "seed": -1,
+        ...
+    }
+}
+```
+Run the simulation using the fixed seed by executing the following command:
+`make test`
+If the seed is set at `-1`, it indicates that a random seed should be generated each time the simulation runs, resulting in different outcomes for each run. However, you can set the seed to any other number to achieve consistent results with a different initial condition.
 
+Setting the seed at -1, numSeeds at 200:
+![Seed -1](https://github.com/hadiyachishti/sugarscape/blob/8656d9bd8e2502ad78bcc20faad00a12ee9bc6a5/seed-1.png)
+
+Setting the seed at 1:
+![Seed 1](https://github.com/hadiyachishti/sugarscape/blob/8656d9bd8e2502ad78bcc20faad00a12ee9bc6a5/seed1.png)
+
+Setting the seed at 50:
+![Seed 50](https://github.com/hadiyachishti/sugarscape/blob/8656d9bd8e2502ad78bcc20faad00a12ee9bc6a5/seed50.png)
+
+Setting the seed at 100:
+![Seed 100](https://github.com/hadiyachishti/sugarscape/blob/8656d9bd8e2502ad78bcc20faad00a12ee9bc6a5/seed100.png)
