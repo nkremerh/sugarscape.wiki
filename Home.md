@@ -83,20 +83,27 @@ If the seed is set at `-1`, it indicates that a random seed should be generated 
 
 Setting the seed at -1, numSeeds at 200:
 
-![Seed -1](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed-1.png)
+![Seed -1](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed-1.png)  
+
+
 
 
 Setting the seed at 1, numSeeds at 200:
 
-![Seed 1](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed1.png)
+![Seed 1](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed1.png)  
+
+
 
 
 Setting the seed at 50, numSeeds at 200:
 
-![Seed 50](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed50.png)
+![Seed 50](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed50.png)  
+
+
 
 
 Setting the seed at 100, numSeeds at 200:
 
-![Seed 100](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed100.png)
+![Seed 100](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed100.png)  
+
 
