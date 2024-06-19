@@ -3,14 +3,24 @@
 ### 1. Raw Sugarscape
 The Raw Sugarscape decision model represents the basic, unmodified behavior of agents as originally described in "Growing Artificial Societies" by Epstein and Axtell. Agents follow rules for movement, resource collection, and interaction without any advanced decision-making strategies. This model serves as a baseline for comparing the effects of more complex decision models. 
 
+
 ### 2. Bentham
 The Bentham decision model is inspired by the utilitarian philosophy of Jeremy Bentham. Agents using this model aim to maximize their overall utility, which often includes considering future outcomes and balancing immediate gains with long-term benefits. This model introduces rational decision-making, simulating agents that prioritize actions leading to the greatest overall happiness or utility.
+
+![Bentham HalfLookahead](https://github.com/hadiyachishti/sugarscape/blob/8327362c152f4504f21a0716b562b64fee43445d/bhf.png)  
+
 
 ### 3. Altruist
 The Altruist decision model describes agents that prioritize the well-being of others over their own. These agents make decisions that benefit the community, even at a personal cost. This model is useful for exploring the dynamics of altruistic behavior and the emergence of social structures where agents work for mutual benefit.
 
+![Altruistic HalfLookahead](https://github.com/hadiyachishti/sugarscape/blob/8327362c152f4504f21a0716b562b64fee43445d/ahf.png)  
+
+
 ### 4. Egoist
 The Egoist decision model characterizes agents that focus solely on their own benefit, disregarding the needs or welfare of others. These agents make decisions that maximize personal gain, often at the expense of others. This model helps in understanding the impact of selfish behavior on resource distribution, social interactions, and overall system stability.
+
+![Egoist HalfLookahead](https://github.com/hadiyachishti/sugarscape/blob/8327362c152f4504f21a0716b562b64fee43445d/ehf.png)  
+
 
 # Plots
 
