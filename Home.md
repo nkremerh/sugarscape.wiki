@@ -82,17 +82,21 @@ Run the simulation using the fixed seed by executing the following command:
 If the seed is set at `-1`, it indicates that a random seed should be generated each time the simulation runs, resulting in different outcomes for each run. However, you can set the seed to any other number to achieve consistent results with a different initial condition.
 
 Setting the seed at -1, numSeeds at 200:
+
 ![Seed -1](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed-1.png)
 
 
-Setting the seed at 1:
+Setting the seed at 1, numSeeds at 200:
+
 ![Seed 1](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed1.png)
 
 
-Setting the seed at 50:
+Setting the seed at 50, numSeeds at 200:
+
 ![Seed 50](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed50.png)
 
 
-Setting the seed at 100:
+Setting the seed at 100, numSeeds at 200:
+
 ![Seed 100](https://github.com/hadiyachishti/sugarscape/blob/d96fe861a4d8eabef1e771975244c7e9ed4b3b76/seed100.png)
 
