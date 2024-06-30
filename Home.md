@@ -5,9 +5,8 @@ Sugarscape is a two-dimensional _n x m_ grid landscape, where each grid cell con
 
 # Requirements
 Sugarscape is written entirely in Python, but there are additional software requirements for helper programs. In order to run Sugarscape, you need the following software packages installed on your system:
-* Bash 4.3 (or newer)
 * GNU Make
-* GNUPlot (optional for generating graphs)
+* gnuplot (optional for generating graphs)
 * Python 3
 * Tk (optional for the graphical interface)
 
