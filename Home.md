@@ -54,7 +54,7 @@ To run a specific example, you run Sugarscape and specify the relevant configura
 python sugarscape.py --conf examples/seasonal_migration.json
 ```
 
-## Edit a Configuration:
+## Edit a Configuration
 Changing a configuration involves changing values in a configuration JSON file. The provided `config.json` is a convenient file to edit since it lists every option in the software (even if those options are _disabled_). An entirely new mechanism unique to our implementation of Sugarscape is the _decision layer_. By changing the _decision model_ used in the decision layer, you can alter how agents behave in the simulation.
 
 By default, agents are greedy and are more than happy to kill and swindle to better their position. As part of the Digital Terraria Lab's research mission, we implement socio-ethical decision models which encourage more cooperative behavior (to varying degrees). To change the decision model to instead use our implementation of Jeremy Bentham's utilitarianism, change the `agentDecisionModels` option from `["none"]` to `["bentham"]`.
